@@ -43,7 +43,7 @@ function App() {
       <header className="app-header">
         <h1>Catálogo de Componentes de Infraestructura</h1>
         <p className="subtitulo">
-          Filtrado y búsqueda en tiempo real sobre listado de hardware
+           Filtrado y búsqueda en tiempo real - Práctica 8 CI/CD
         </p>
       </header>
 
